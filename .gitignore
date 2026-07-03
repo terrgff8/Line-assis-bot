@@ -1,0 +1,16 @@
+# 憑證與個人設定 — 絕不提交
+config.py
+
+# 個人資料
+*.xlsx
+*.db
+LINE圖片/
+
+# Log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
